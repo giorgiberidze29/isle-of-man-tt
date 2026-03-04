@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leaders' Motorcycles</title>
+    <link rel="stylesheet" href="motorcycles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+    <div class="logo">ISLE OF MAN TT</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="info.html">Information</a></li>
+            <li><a href="leaders.html">Current Leaders</a></li>
+            <li><a href="motorcycles.html" class="active">Leaders' Motorcycles</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="motorcycles-header">
+    <h1>Leaders' Motorcycles</h1>
+    <p>Click on a motorcycle to see detailed statistics.</p>
+</section>
+
+<section class="motorcycles-gallery">
+    <div class="container">
+
+        <div class="motorcycle-card" data-rider="Peter Hickman" data-bike="BMW S1000RR" data-power="205 hp" data-top-speed="299 km/h" data-torque="113 Nm">
+            <img src="img/peterbike.jpg" alt="Peter Hickman's BMW">
+            <h3>Peter Hickman</h3>
+        </div>
+
+        <div class="motorcycle-card" data-rider="Michael Dunlop" data-bike="Kawasaki Ninja ZX-10R" data-power="203 hp" data-top-speed="298 km/h" data-torque="114 Nm">
+            <img src="img/michaelbike.avif" alt="Michael Dunlop's Kawasaki">
+            <h3>Michael Dunlop</h3>
+        </div>
+
+        <div class="motorcycle-card" data-rider="John McGuinness" data-bike="Honda CBR1000RR" data-power="200 hp" data-top-speed="295 km/h" data-torque="112 Nm">
+            <img src="img/cbr1000rr.avif" alt="John McGuinness' Honda">
+            <h3>John McGuinness</h3>
+        </div>
+
+    </div>
+</section>
+
+<div id="bike-stats" class="bike-stats">
+    <div class="stats-content">
+        <span id="close-stats">&times;</span>
+        <h2 id="rider-name">Rider Name</h2>
+        <p><strong>Motorcycle:</strong> <span id="bike-name"></span></p>
+        <p><strong>Power:</strong> <span id="bike-power"></span></p>
+        <p><strong>Top Speed:</strong> <span id="bike-speed"></span></p>
+        <p><strong>Torque:</strong> <span id="bike-torque"></span></p>
+        <img id="bike-diagram" src="" alt="Bike Diagram">
+    </div>
+</div>
+
+<script src="motorcycles.js"></script>
+</body>
+</html>
